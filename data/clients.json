@@ -23,6 +23,25 @@
   ],
   "clients": [
     {
+      "id": "camille-adams",
+      "name": "Camille Adams",
+      "disciplines": [
+        "Screenwriter",
+        "Producer"
+      ],
+      "image": "/assets/images/placeholders/camille-adams.webp",
+      "imageAlt": "Portrait of Camille Adams",
+      "primaryUrl": "https://www.camilleadams.com/",
+      "primaryLabel": "Website",
+      "secondaryUrl": null,
+      "secondaryLabel": null,
+      "coManagement": null,
+      "bio": null,
+      "status": null,
+      "featured": false,
+      "order": 5
+    },
+    {
       "id": "carlo-nicdao",
       "name": "Carlo Nicdao",
       "disciplines": [
